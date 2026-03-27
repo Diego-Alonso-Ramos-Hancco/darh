@@ -246,6 +246,11 @@ insert into TCarga values('39','D0039','AS039','Primer Semestre');
 insert into TCarga values('40','D0040','AS040','Segundo Semestre');
 
 SELECT * FROM TCarga
+--esta es la segunda version del trabajo
+--que incluya mas datos
+
+--Tabla cargar
+
 
 
 
